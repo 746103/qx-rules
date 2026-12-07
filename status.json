@@ -203,7 +203,7 @@
  "scripts/devchristian1337/spot-NoScrollAd.js": "ok",
  "scripts/devchristian1337/spot-NoSearchAd.js": "ok",
  "scripts/devchristian1337/spot-gabo.js": "ok",
- "scripts/devchristian1337/spot-proto-eevee.js": "ok",
+ "scripts/devchristian1337/spot-proto-eevee.js": "FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy",
  "scripts/devchristian1337/spot-proto-ev3.js": "ok",
  "scripts/fmz200/51card.js": "ok",
  "scripts/fmz200/555Ad.js": "ok",

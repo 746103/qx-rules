@@ -126,7 +126,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/devchristian1337/spot-NoSearchAd.js` | https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoSearchAd.js | ok |
 | `scripts/devchristian1337/spot-NoHomeAd.js` | https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoHomeAd.js | ok |
 | `scripts/devchristian1337/spot-NoScrollAd.js` | https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoScrollAd.js | ok |
-| `scripts/devchristian1337/spot-proto-eevee.js` | https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-eevee.js | ok |
+| `scripts/devchristian1337/spot-proto-eevee.js` | https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-eevee.js | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `scripts/devchristian1337/spot-proto-ev3.js` | https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-ev3.js | ok |
 | `scripts/NSNanoCat/api.js` | https://github.com/NSNanoCat/PreferencePanes/releases/download/v1.3.1/api.js | ok |
 | `scripts/DualSubs/Manifest.response.bundle.js` | https://github.com/DualSubs/Universal/releases/download/v1.8.3/Manifest.response.bundle.js | ok |
