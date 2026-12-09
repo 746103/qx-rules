@@ -239,7 +239,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/zirawell/tuhu.js` | https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/tuhu.js | ok |
 | `scripts/app2smile/vgtime.js` | https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js | ok |
 | `scripts/fmz200/dict-youdao-ad.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js | ok |
-| `scripts/Keywos/wyres.js` | https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js | ok |
+| `scripts/Keywos/wyres.js` | https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `scripts/zZPiglet/UnblockURLinWeChat.js` | https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js | ok |
 | `scripts/Sliverkiss/wnbz.js` | https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/wnbz.js | ok |
 | `scripts/ishowshu/goofish.js` | https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js | ok |
@@ -324,6 +324,6 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `others/DualSubs/DualSubs.Translate.PreferencePanes.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.3/DualSubs.Translate.PreferencePanes.json | ok |
 | `others/DualSubs/DualSubs.External.PreferencePanes.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.3/DualSubs.External.PreferencePanes.json | ok |
 | `others/DualSubs/DualSubs.API.Translate.PreferencePanes.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.3/DualSubs.API.Translate.PreferencePanes.json | ok |
-| `others/Keywos/caiyun.json` | https://raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json | ok |
+| `others/Keywos/caiyun.json` | https://raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `others/DualSubs/DualSubs.YouTube.PreferencePanes.json` | https://github.com/DualSubs/YouTube/releases/download/v1.6.0/DualSubs.YouTube.PreferencePanes.json | ok |
 | `others/DualSubs/DualSubs.Spotify.PreferencePanes.json` | https://github.com/DualSubs/Spotify/releases/download/v1.10.0/DualSubs.Spotify.PreferencePanes.json | ok |
