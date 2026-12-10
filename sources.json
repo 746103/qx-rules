@@ -1619,6 +1619,12 @@
    "url": "https://github.com/DualSubs/Universal/releases/latest/download/External.Lyrics.response.bundle.js",
    "kind": "script",
    "parent": "rewrite/DualSubs/DualSubs.Spotify.snippet"
+  },
+  {
+   "path": "scripts/fmz200/wyy.js",
+   "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
   }
  ],
  "exclude_hosts": [

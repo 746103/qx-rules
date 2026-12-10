@@ -98,7 +98,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `rewrite/DualSubs/DualSubs.YouTube.snippet` | https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.snippet | ok |
 | `rewrite/DualSubs/DualSubs.Spotify.snippet` | https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.snippet | ok |
 
-## 脚本 scripts/ (157)
+## 脚本 scripts/ (158)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -259,6 +259,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/DualSubs/response.bundle_2.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.0/response.bundle.js | ok |
 | `scripts/DualSubs/request.bundle_2.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.0/request.bundle.js | ok |
 | `scripts/DualSubs/External.Lyrics.response.bundle.js` | https://github.com/DualSubs/Universal/releases/latest/download/External.Lyrics.response.bundle.js | ok |
+| `scripts/fmz200/wyy.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js | ok |
 
 ## 图标 icons/ (50)
 
