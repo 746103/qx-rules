@@ -98,7 +98,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `rewrite/DualSubs/DualSubs.YouTube.snippet` | https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.snippet | ok |
 | `rewrite/DualSubs/DualSubs.Spotify.snippet` | https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.snippet | ok |
 
-## 脚本 scripts/ (158)
+## 脚本 scripts/ (166)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -260,6 +260,14 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/DualSubs/request.bundle_2.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.0/request.bundle.js | ok |
 | `scripts/DualSubs/External.Lyrics.response.bundle.js` | https://github.com/DualSubs/Universal/releases/latest/download/External.Lyrics.response.bundle.js | ok |
 | `scripts/fmz200/wyy.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js | ok |
+| `scripts/NSNanoCat/api_2.js` | https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js | ok |
+| `scripts/DualSubs/Manifest.response.bundle_2.js` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/Manifest.response.bundle.js | ok |
+| `scripts/DualSubs/Composite.Subtitles.response.bundle_3.js` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/Composite.Subtitles.response.bundle.js | ok |
+| `scripts/DualSubs/Translate.response.bundle_3.js` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/Translate.response.bundle.js | ok |
+| `scripts/DualSubs/request.bundle_3.js` | https://github.com/DualSubs/YouTube/releases/download/v1.6.1/request.bundle.js | ok |
+| `scripts/DualSubs/response.bundle_3.js` | https://github.com/DualSubs/YouTube/releases/download/v1.6.1/response.bundle.js | ok |
+| `scripts/DualSubs/response.bundle_4.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.1/response.bundle.js | ok |
+| `scripts/DualSubs/request.bundle_4.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.1/request.bundle.js | ok |
 
 ## 图标 icons/ (50)
 
@@ -316,7 +324,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `icons/Koolson/Global.png` | https://github.com/Koolson/Qure/raw/master/IconSet/mini/Global.png | ok |
 | `icons/ddgksf2013/ai.png` | https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/ai.png | ok |
 
-## 其他 others/ (8)
+## 其他 others/ (15)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -328,3 +336,10 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `others/Keywos/caiyun.json` | https://raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `others/DualSubs/DualSubs.YouTube.PreferencePanes.json` | https://github.com/DualSubs/YouTube/releases/download/v1.6.0/DualSubs.YouTube.PreferencePanes.json | ok |
 | `others/DualSubs/DualSubs.Spotify.PreferencePanes.json` | https://github.com/DualSubs/Spotify/releases/download/v1.10.0/DualSubs.Spotify.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.Universal.PreferencePanes_2.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.Universal.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.Composite.PreferencePanes_2.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.Composite.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.Translate.PreferencePanes_2.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.Translate.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.External.PreferencePanes_2.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.External.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.API.Translate.PreferencePanes_2.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.API.Translate.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.YouTube.PreferencePanes_2.json` | https://github.com/DualSubs/YouTube/releases/download/v1.6.1/DualSubs.YouTube.PreferencePanes.json | ok |
+| `others/DualSubs/DualSubs.Spotify.PreferencePanes_2.json` | https://github.com/DualSubs/Spotify/releases/download/v1.10.1/DualSubs.Spotify.PreferencePanes.json | ok |

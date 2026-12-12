@@ -1625,6 +1625,96 @@
    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js",
    "kind": "script",
    "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/NSNanoCat/api_2.js",
+   "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.Universal.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.Universal.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.Composite.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.Composite.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.Translate.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.Translate.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.External.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.External.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.API.Translate.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.API.Translate.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/Manifest.response.bundle_2.js",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/Manifest.response.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/Composite.Subtitles.response.bundle_3.js",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/Composite.Subtitles.response.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/Translate.response.bundle_3.js",
+   "url": "https://github.com/DualSubs/Universal/releases/download/v1.8.4/Translate.response.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.Universal.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.YouTube.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/YouTube/releases/download/v1.6.1/DualSubs.YouTube.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.YouTube.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/request.bundle_3.js",
+   "url": "https://github.com/DualSubs/YouTube/releases/download/v1.6.1/request.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.YouTube.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/response.bundle_3.js",
+   "url": "https://github.com/DualSubs/YouTube/releases/download/v1.6.1/response.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.YouTube.snippet"
+  },
+  {
+   "path": "others/DualSubs/DualSubs.Spotify.PreferencePanes_2.json",
+   "url": "https://github.com/DualSubs/Spotify/releases/download/v1.10.1/DualSubs.Spotify.PreferencePanes.json",
+   "kind": "data",
+   "parent": "rewrite/DualSubs/DualSubs.Spotify.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/response.bundle_4.js",
+   "url": "https://github.com/DualSubs/Spotify/releases/download/v1.10.1/response.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.Spotify.snippet"
+  },
+  {
+   "path": "scripts/DualSubs/request.bundle_4.js",
+   "url": "https://github.com/DualSubs/Spotify/releases/download/v1.10.1/request.bundle.js",
+   "kind": "script",
+   "parent": "rewrite/DualSubs/DualSubs.Spotify.snippet"
   }
  ],
  "exclude_hosts": [
