@@ -98,7 +98,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `rewrite/DualSubs/DualSubs.YouTube.snippet` | https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.snippet | ok |
 | `rewrite/DualSubs/DualSubs.Spotify.snippet` | https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.snippet | ok |
 
-## 脚本 scripts/ (166)
+## 脚本 scripts/ (173)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -268,6 +268,13 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/DualSubs/response.bundle_3.js` | https://github.com/DualSubs/YouTube/releases/download/v1.6.1/response.bundle.js | ok |
 | `scripts/DualSubs/response.bundle_4.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.1/response.bundle.js | ok |
 | `scripts/DualSubs/request.bundle_4.js` | https://github.com/DualSubs/Spotify/releases/download/v1.10.1/request.bundle.js | ok |
+| `scripts/fmz200/weibo_lite.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_lite.js | ok |
+| `scripts/fmz200/weibo_ads.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_ads.js | ok |
+| `scripts/fmz200/weibo_main.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_main.js | ok |
+| `scripts/zmqcherish/weibo_launch.js` | https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js | ok |
+| `scripts/zmqcherish/weibo_main.js` | https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js | ok |
+| `scripts/fmz200/weibo_vip.js` | https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js | ok |
+| `scripts/fmz200/X_ads.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js | ok |
 
 ## 图标 icons/ (50)
 
@@ -324,7 +331,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `icons/Koolson/Global.png` | https://github.com/Koolson/Qure/raw/master/IconSet/mini/Global.png | ok |
 | `icons/ddgksf2013/ai.png` | https://raw.githubusercontent.com/ddgksf2013/Icon/master/qx/ai.png | ok |
 
-## 其他 others/ (15)
+## 其他 others/ (16)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -343,3 +350,4 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `others/DualSubs/DualSubs.API.Translate.PreferencePanes_2.json` | https://github.com/DualSubs/Universal/releases/download/v1.8.4/DualSubs.API.Translate.PreferencePanes.json | ok |
 | `others/DualSubs/DualSubs.YouTube.PreferencePanes_2.json` | https://github.com/DualSubs/YouTube/releases/download/v1.6.1/DualSubs.YouTube.PreferencePanes.json | ok |
 | `others/DualSubs/DualSubs.Spotify.PreferencePanes_2.json` | https://github.com/DualSubs/Spotify/releases/download/v1.10.1/DualSubs.Spotify.PreferencePanes.json | ok |
+| `others/fmz200/reject-dict.json` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/reject-dict.json | ok |

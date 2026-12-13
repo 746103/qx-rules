@@ -1715,6 +1715,54 @@
    "url": "https://github.com/DualSubs/Spotify/releases/download/v1.10.1/request.bundle.js",
    "kind": "script",
    "parent": "rewrite/DualSubs/DualSubs.Spotify.snippet"
+  },
+  {
+   "path": "others/fmz200/reject-dict.json",
+   "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/reject-dict.json",
+   "kind": "data",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/fmz200/weibo_lite.js",
+   "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_lite.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/fmz200/weibo_ads.js",
+   "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_ads.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/fmz200/weibo_main.js",
+   "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_main.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/zmqcherish/weibo_launch.js",
+   "url": "https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/zmqcherish/weibo_main.js",
+   "url": "https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/fmz200/weibo_vip.js",
+   "url": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/fmz200/X_ads.js",
+   "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js",
+   "kind": "script",
+   "parent": "rewrite/fmz200/rewrite.snippet"
   }
  ],
  "exclude_hosts": [

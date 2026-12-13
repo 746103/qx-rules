@@ -64,6 +64,7 @@
  "others/DualSubs/DualSubs.YouTube.PreferencePanes.json": "ok",
  "others/DualSubs/DualSubs.YouTube.PreferencePanes_2.json": "ok",
  "others/Keywos/caiyun.json": "FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy",
+ "others/fmz200/reject-dict.json": "ok",
  "rewrite/DualSubs/DualSubs.Spotify.snippet": "ok",
  "rewrite/DualSubs/DualSubs.Universal.snippet": "ok",
  "rewrite/DualSubs/DualSubs.YouTube.snippet": "ok",
@@ -227,6 +228,7 @@
  "scripts/fmz200/QuDa.js": "ok",
  "scripts/fmz200/Smzdm.js": "ok",
  "scripts/fmz200/T3.js": "ok",
+ "scripts/fmz200/X_ads.js": "ok",
  "scripts/fmz200/adrive.js": "ok",
  "scripts/fmz200/alittle-tea.js": "ok",
  "scripts/fmz200/applet.js": "ok",
@@ -275,6 +277,10 @@
  "scripts/fmz200/soul_ads.js": "ok",
  "scripts/fmz200/umetrip_ads.js": "ok",
  "scripts/fmz200/watsons.js": "ok",
+ "scripts/fmz200/weibo_ads.js": "ok",
+ "scripts/fmz200/weibo_lite.js": "ok",
+ "scripts/fmz200/weibo_main.js": "ok",
+ "scripts/fmz200/weibo_vip.js": "ok",
  "scripts/fmz200/wyy.js": "ok",
  "scripts/fmz200/xiaodaka.js": "ok",
  "scripts/fmz200/xiaohongshu.js": "ok",
@@ -307,5 +313,7 @@
  "scripts/zirawell/qmai.js": "ok",
  "scripts/zirawell/tuhu.js": "ok",
  "scripts/zirawell/usmile.js": "ok",
- "scripts/zirawell/wechatApplet.js": "ok"
+ "scripts/zirawell/wechatApplet.js": "ok",
+ "scripts/zmqcherish/weibo_launch.js": "ok",
+ "scripts/zmqcherish/weibo_main.js": "ok"
 }
