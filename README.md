@@ -104,7 +104,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 |---|---|---|
 | `scripts/KOP-XIAO/IP_API.js` | https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js | ok |
 | `scripts/KOP-XIAO/resource-parser.js` | https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js | ok |
-| `scripts/CC13594759/IPPure.js` | https://raw.githubusercontent.com/CC13594759/QuantumultX/main/IPPure.js | ok |
+| `scripts/CC13594759/IPPure.js` | https://raw.githubusercontent.com/CC13594759/QuantumultX/main/IPPure.js | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `scripts/deezertidal/histoday.js` | https://raw.githubusercontent.com/deezertidal/private/main/histoday.js | ok |
 | `scripts/deezertidal/oil.js` | https://raw.githubusercontent.com/deezertidal/private/main/oil.js | ok |
 | `scripts/Neurocoda/AutoMonitorTF.js` | https://raw.githubusercontent.com/Neurocoda/AutoTF/refs/heads/main/AutoMonitorTF.js | ok |

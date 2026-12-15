@@ -143,7 +143,7 @@
  "rules/fmz200/filter.list": "ok",
  "rules/fmz200/filterFix.list": "ok",
  "rules/limbopro.com/Adblock4limbo.list": "ok",
- "scripts/CC13594759/IPPure.js": "ok",
+ "scripts/CC13594759/IPPure.js": "FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy",
  "scripts/DualSubs/Composite.Subtitles.response.bundle.js": "ok",
  "scripts/DualSubs/Composite.Subtitles.response.bundle_2.js": "ok",
  "scripts/DualSubs/Composite.Subtitles.response.bundle_3.js": "ok",
