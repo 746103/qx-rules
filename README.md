@@ -50,7 +50,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `rewrite/ZenmoFeiShi/Keep.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Keep.snippet | ok |
 | `rewrite/ZenmoFeiShi/T3.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/T3.snippet | ok |
 | `rewrite/ZenmoFeiShi/Youtube.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Youtube.snippet | ok |
-| `rewrite/ZenmoFeiShi/Yt-zh.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Yt-zh.snippet | ok |
+| `rewrite/ZenmoFeiShi/Yt-zh.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Yt-zh.snippet | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `rewrite/ZenmoFeiShi/TB.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TB.snippet | ok |
 | `rewrite/ZenmoFeiShi/SF.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/SF.snippet | ok |
 | `rewrite/ZenmoFeiShi/WxPureDominion.snippet` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/WxPureDominion.snippet | ok |
@@ -98,7 +98,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `rewrite/DualSubs/DualSubs.YouTube.snippet` | https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.snippet | ok |
 | `rewrite/DualSubs/DualSubs.Spotify.snippet` | https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.snippet | ok |
 
-## 脚本 scripts/ (173)
+## 脚本 scripts/ (176)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -114,9 +114,9 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/RavelloH/ip_test.js` | https://gist.github.com/RavelloH/d4152389cd810a402b641a625ce83857/raw/ip_test.js | ok |
 | `scripts/unknowntokyo/dns-clear-cache.js` | https://raw.githubusercontent.com/unknowntokyo/surge-list/master/X/dns-clear-cache.js | ok |
 | `scripts/MaYIHEI/milottery.js` | https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/milottery/milottery.js | ok |
-| `scripts/ZenmoFeiShi/youtube.response.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/youtube.response.js | ok |
-| `scripts/ZenmoFeiShi/yt-sub-clean.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-sub-clean.js | ok |
-| `scripts/ZenmoFeiShi/yt-zh-sub.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-zh-sub.js | ok |
+| `scripts/ZenmoFeiShi/youtube.response.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/youtube.response.js | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
+| `scripts/ZenmoFeiShi/yt-sub-clean.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-sub-clean.js | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
+| `scripts/ZenmoFeiShi/yt-zh-sub.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-zh-sub.js | FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy |
 | `scripts/app2smile/tieba-json.js` | https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-json.js | ok |
 | `scripts/app2smile/tieba-proto.js` | https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-proto.js | ok |
 | `scripts/ZenmoFeiShi/MeiTuanNoAd.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MeiTuanNoAd.js | ok |
@@ -275,6 +275,9 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/zmqcherish/weibo_main.js` | https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js | ok |
 | `scripts/fmz200/weibo_vip.js` | https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js | ok |
 | `scripts/fmz200/X_ads.js` | https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js | ok |
+| `scripts/ZenmoFeiShi/yt-auto-header.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-header.js | ok |
+| `scripts/ZenmoFeiShi/yt-auto-request.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-request.js | ok |
+| `scripts/ZenmoFeiShi/yt-auto-response.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-response.js | ok |
 
 ## 图标 icons/ (50)
 

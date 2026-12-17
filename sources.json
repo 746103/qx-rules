@@ -1763,6 +1763,24 @@
    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js",
    "kind": "script",
    "parent": "rewrite/fmz200/rewrite.snippet"
+  },
+  {
+   "path": "scripts/ZenmoFeiShi/yt-auto-header.js",
+   "url": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-header.js",
+   "kind": "script",
+   "parent": "rewrite/ZenmoFeiShi/Youtube.snippet"
+  },
+  {
+   "path": "scripts/ZenmoFeiShi/yt-auto-request.js",
+   "url": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-request.js",
+   "kind": "script",
+   "parent": "rewrite/ZenmoFeiShi/Youtube.snippet"
+  },
+  {
+   "path": "scripts/ZenmoFeiShi/yt-auto-response.js",
+   "url": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-response.js",
+   "kind": "script",
+   "parent": "rewrite/ZenmoFeiShi/Youtube.snippet"
   }
  ],
  "exclude_hosts": [
