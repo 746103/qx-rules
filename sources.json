@@ -1781,6 +1781,12 @@
    "url": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-response.js",
    "kind": "script",
    "parent": "rewrite/ZenmoFeiShi/Youtube.snippet"
+  },
+  {
+   "path": "scripts/ZenmoFeiShi/yt-auto-response_2.js",
+   "url": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-response.js?v=1.2.0",
+   "kind": "script",
+   "parent": "rewrite/ZenmoFeiShi/Youtube.snippet"
   }
  ],
  "exclude_hosts": [

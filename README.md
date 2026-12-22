@@ -98,7 +98,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `rewrite/DualSubs/DualSubs.YouTube.snippet` | https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.snippet | ok |
 | `rewrite/DualSubs/DualSubs.Spotify.snippet` | https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.snippet | ok |
 
-## 脚本 scripts/ (176)
+## 脚本 scripts/ (177)
 
 | 文件 | 原始地址 | 状态 |
 |---|---|---|
@@ -278,6 +278,7 @@ Raw 地址前缀：`https://raw.githubusercontent.com/746103/qx-rules/main/`
 | `scripts/ZenmoFeiShi/yt-auto-header.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-header.js | ok |
 | `scripts/ZenmoFeiShi/yt-auto-request.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-request.js | ok |
 | `scripts/ZenmoFeiShi/yt-auto-response.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-response.js | ok |
+| `scripts/ZenmoFeiShi/yt-auto-response_2.js` | https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/yt-auto-response.js?v=1.2.0 | ok |
 
 ## 图标 icons/ (50)
 

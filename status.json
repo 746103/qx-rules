@@ -190,6 +190,7 @@
  "scripts/ZenmoFeiShi/yt-auto-header.js": "ok",
  "scripts/ZenmoFeiShi/yt-auto-request.js": "ok",
  "scripts/ZenmoFeiShi/yt-auto-response.js": "ok",
+ "scripts/ZenmoFeiShi/yt-auto-response_2.js": "ok",
  "scripts/ZenmoFeiShi/yt-sub-clean.js": "FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy",
  "scripts/ZenmoFeiShi/yt-zh-sub.js": "FAILED (HTTPError: HTTP Error 404: Not Found); kept old copy",
  "scripts/androidcn/tonghuashun.js": "ok",
