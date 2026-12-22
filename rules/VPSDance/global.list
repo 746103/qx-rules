@@ -2,9 +2,16 @@
 # Aggregated global AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+HOST-SUFFIX,302.ai,global
+
 # Adobe Firefly / Core
 HOST-SUFFIX,firefly.adobe.com,global
 HOST-SUFFIX,firefly.adobe.io,global
+
+# AIHubMix / Core
+HOST,api.inferera.com,global
+HOST-SUFFIX,aihubmix.com,global
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,global
@@ -52,7 +59,6 @@ IP-ASN,399358,global,no-resolve
 HOST,anthropic-com.ghost.io,global
 HOST,anthropic.auth0.com,global
 HOST,anthropic.com.cdn.cloudflare.net,global
-HOST,browser-intake-us5-datadoghq.com,global
 HOST,cdn.growthbook.io,global
 HOST,cdn.usefathom.com,global
 HOST,servd-anthropic-website.b-cdn.net,global
@@ -69,12 +75,17 @@ HOST-SUFFIX,lcicat.org,global
 HOST-SUFFIX,lcicollections.org,global
 HOST-SUFFIX,mcpservertest.online,global
 HOST-SUFFIX,muthos.com,global
-HOST-SUFFIX,sentry.io,global
 HOST-SUFFIX,sillylittleguy.org,global
 HOST-SUFFIX,statsigapi.net,global
 HOST-KEYWORD,datadog,global
 HOST-KEYWORD,sentry,global
 HOST-KEYWORD,sift,global
+
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,global
+
+# Artificial Analysis / Core
+HOST-SUFFIX,artificialanalysis.ai,global
 
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,global
@@ -93,6 +104,7 @@ HOST-SUFFIX,cici.com,global
 HOST-SUFFIX,ciciai.com,global
 HOST-SUFFIX,ciciaicdn.com,global
 HOST-SUFFIX,coze.com,global
+HOST-SUFFIX,dola.com,global
 HOST-SUFFIX,lf3-static.bytednsdoc.com,global
 HOST-SUFFIX,marscode.com,global
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,global
@@ -137,45 +149,49 @@ HOST-SUFFIX,comfyregistry.org,global
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,global
 
+# Context7 / Core
+HOST-SUFFIX,context7.com,global
+
 # Continue / Core
 HOST-SUFFIX,continue.dev,global
 
 # Copilot / Core
+HOST,copilot-reports.github.com,global
+HOST,copilot-telemetry.githubusercontent.com,global
 HOST,location.microsoft.com,global
 HOST,odc.officeapps.live.com,global
+HOST,sydney.bing.com,global
+HOST-SUFFIX,copilot.cloud.microsoft,global
+HOST-SUFFIX,copilot.com,global
 HOST-SUFFIX,copilot.microsoft.com,global
 HOST-SUFFIX,githubcopilot.com,global
 
+# Copilot / Realtime
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com,global
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com,global
+HOST,production-copilot-host-centralus.webpubsub.azure.com,global
+HOST,production-copilot-host-eastasia.webpubsub.azure.com,global
+HOST,production-copilot-host-westus.webpubsub.azure.com,global
+HOST,production-copilot-host-westus3.webpubsub.azure.com,global
+HOST,production-copilot-host.webpubsub.azure.com,global
+
 # Copilot / Third-Party
 HOST,api.msn.com,global
-HOST,api.statsig.com,global
 HOST,assets.msn.com,global
-HOST,browser-intake-datadoghq.com,global
+HOST,bing-shopping.microsoft-falcon.io,global
+HOST,challenges.cloudflare.com,global
 HOST,copilot-proxy.githubusercontent.com,global
+HOST,copilot-telemetry-service.githubusercontent.com,global
 HOST,copilot-workspace.githubnext.com,global
 HOST,copilotprodattachments.blob.core.windows.net,global
+HOST,default.exp-tas.com,global
+HOST,edgeservices.bing.com,global
 HOST,gateway.bingviz.microsoft.net,global
 HOST,gateway.bingviz.microsoftapp.net,global
-HOST,in.appcenter.ms,global
-HOST,production-copilot-host-westus.webpubsub.azure.com,global
-HOST,self.events.data.microsoft.com,global
-HOST,static.cloudflareinsights.com,global
-HOST,sydney.bing.com,global
-HOST-SUFFIX,algolia.net,global
-HOST-SUFFIX,api.microsoftapp.net,global
-HOST-SUFFIX,auth0.com,global
-HOST-SUFFIX,bing-shopping.microsoft-falcon.io,global
-HOST-SUFFIX,challenges.cloudflare.com,global
-HOST-SUFFIX,client-api.arkoselabs.com,global
-HOST-SUFFIX,edgeservices.bing.com,global
-HOST-SUFFIX,events.statsigapi.net,global
-HOST-SUFFIX,featuregates.org,global
-HOST-SUFFIX,identrust.com,global
-HOST-SUFFIX,launchdarkly.com,global
-HOST-SUFFIX,observeit.net,global
-HOST-SUFFIX,segment.io,global
-HOST-SUFFIX,stripe.com,global
-IP-ASN,14061,global,no-resolve
+HOST,origin-tracker.githubusercontent.com,global
+
+# Copilot / Discovered
+HOST-SUFFIX,copilot-stg.com,global
 
 # CrewAI / Core
 HOST-SUFFIX,crewai.com,global
@@ -194,7 +210,11 @@ HOST-SUFFIX,deepinfra.com,global
 HOST-SUFFIX,descript.com,global
 
 # Devin / Core
+HOST-SUFFIX,deepwiki.com,global
 HOST-SUFFIX,devin.ai,global
+
+# Devin / Discovered
+HOST-SUFFIX,deepwiki.org,global
 
 # Dia Browser / Core
 HOST-SUFFIX,diabrowser.com,global
@@ -337,6 +357,7 @@ HOST-SUFFIX,langchain.com,global
 HOST-SUFFIX,leonardo.ai,global
 
 # LMArena / Core
+HOST-SUFFIX,arena.ai,global
 HOST-SUFFIX,lmarena.ai,global
 
 # LM Studio / Core
@@ -379,6 +400,10 @@ HOST-SUFFIX,mistral.ai,global
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global
 
+# NVIDIA NIM / Core
+HOST,build.nvidia.com,global
+HOST,integrate.api.nvidia.com,global
+
 # Ollama / Core
 HOST-SUFFIX,ollama.com,global
 
@@ -404,13 +429,29 @@ IP-CIDR,64.23.132.171/32,global,no-resolve
 IP6-CIDR,2604:f20::/32,global,no-resolve
 IP-ASN,401518,global,no-resolve
 
-# OpenAI / Third-Party
+# OpenAI / Authentication
+HOST,cdn.workos.com,global
+HOST,client-api.arkoselabs.com,global
+HOST,forwarder.workos.com,global
+HOST,frontend-apps-multi-region.workos.com,global
+HOST,images.workoscdn.com,global
 HOST,openai-api.arkoselabs.com,global
+HOST,setup.workos.com,global
+HOST,workos.imgix.net,global
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,global
+HOST,browser-intake-datadoghq.com,global
+HOST,js.stripe.com,global
+HOST,o207216.ingest.sentry.io,global
+HOST,o207216.ingest.us.sentry.io,global
+HOST,o33249.ingest.sentry.io,global
+HOST,o33249.ingest.us.sentry.io,global
 HOST,openaiassets.blob.core.windows.net,global
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,global
 HOST,openaicomproductionae4b.blob.core.windows.net,global
 HOST,production-openaicom-storage.azureedge.net,global
-HOST-SUFFIX,api.statsig.com,global
+HOST,rum.browser-intake-datadoghq.com,global
 HOST-SUFFIX,chatgpt.site,global
 HOST-SUFFIX,host.livekit.cloud,global
 HOST-SUFFIX,oaistatsig.com,global
@@ -425,6 +466,7 @@ HOST-SUFFIX,turn.livekit.cloud,global
 HOST-SUFFIX,openart.ai,global
 
 # OpenClaw / Core
+HOST-SUFFIX,clawhub.ai,global
 HOST-SUFFIX,openclaw.ai,global
 
 # OpenCode / Core
@@ -432,6 +474,9 @@ HOST-SUFFIX,opencode.ai,global
 
 # OpenRouter / Core
 HOST-SUFFIX,openrouter.ai,global
+
+# OpenSpec / Core
+HOST-SUFFIX,openspec.dev,global
 
 # Otter.ai / Core
 HOST-SUFFIX,otter.ai,global
@@ -504,6 +549,12 @@ HOST-SUFFIX,udio.com,global
 HOST-SUFFIX,v0.app,global
 HOST-SUFFIX,v0.dev,global
 
+# Vercel AI Gateway / Core
+HOST,ai-gateway.vercel.sh,global
+
+# Voyage AI / Core
+HOST-SUFFIX,voyageai.com,global
+
 # Windsurf / Core
 HOST-SUFFIX,codeium.com,global
 HOST-SUFFIX,codeiumdata.com,global
@@ -529,3 +580,22 @@ HOST-SUFFIX,youmind.site,global
 
 # Zed / Core
 HOST-SUFFIX,zed.dev,global
+
+# Discovered (global) / AI services
+HOST-SUFFIX,agentclientprotocol.com,global
+HOST-SUFFIX,comfyci.org,global
+HOST-SUFFIX,dreamgen.com,global
+HOST-SUFFIX,magnific.com,global
+HOST-SUFFIX,mozilla.ai,global
+HOST-SUFFIX,notegpt.io,global
+HOST-SUFFIX,novelai.net,global
+HOST-SUFFIX,oystermercury.top,global
+HOST-SUFFIX,plannotator.ai,global
+HOST-SUFFIX,sider.ai,global
+HOST-SUFFIX,spicywriter.com,global
+HOST-SUFFIX,syntx.ai,global
+HOST-SUFFIX,talkai.info,global
+HOST-SUFFIX,tapnow.ai,global
+HOST-SUFFIX,tripo3d.ai,global
+HOST-SUFFIX,typesafe.ai,global
+HOST-SUFFIX,undetectable.ai,global
